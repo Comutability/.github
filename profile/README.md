@@ -46,7 +46,7 @@ Our scope is deliberately broad. Projects may include everyday utilities, educat
 
 You don't need to know how to programme to help. Start by sharing a real problem, reviewing an idea, testing usability or improving documentation. When proposing an idea, explain **who it helps**, **what problem it solves**, and **why existing options fall short**.
 
-**Current phase:** Establishing the community. Our founding charter is approved. Secure Net and Commonveil are under active development in the open. [FileGuide](https://github.com/Comutability/Community/blob/main/projects/001-fileguide/PROJECT-BRIEF.md) is selected as a **discovery project**, subject to user validation. Community governance policies remain proposals. Protocol changes are decided through public proposals and need a qualified human security review before acceptance.
+**Current phase:** Establishing the community. Our founding charter is approved. Secure Net and Commonveil are under active development in the open. [FileGuide](https://github.com/Comutability/Community/blob/main/projects/001-fileguide/PROJECT-BRIEF.md) is selected as a **discovery project**, subject to user validation. Community governance policies remain proposals. For Secure Net, a public proposal process is proposed but not yet ratified: changes would be decided through public proposals, and security-sensitive changes would need a qualified human security review before acceptance.
 
 ---
 
