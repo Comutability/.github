@@ -8,6 +8,8 @@ This public repository holds Comutability's GitHub organisation profile and, eve
 
 **Status:** The founding charter is approved. Governance, contribution and security policies are currently proposals in [Community PR #1](https://github.com/Comutability/Community/pull/1), not adopted rules.
 
+Our projects: [Secure Net](https://github.com/Comutability/secure-net) (an open, end-to-end encrypted, quantum-resistant protocol, in draft) and [Commonveil](https://github.com/Comutability/commonveil-rebuild) (its first site). The website is [comutability.org](https://comutability.org).
+
 **Built together. Open to everyone.**
 
 ## Unified working model (under review)

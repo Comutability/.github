@@ -23,6 +23,16 @@ We believe that helpful technology should be understandable, adaptable and avail
 
 Our scope is deliberately broad. Projects may include everyday utilities, education and accessibility software, creative applications, AI and automation, privacy tools, infrastructure or developer tools.
 
+## What we're building
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Secure Net](https://github.com/Comutability/secure-net) | An open protocol for private, end-to-end encrypted, quantum-resistant communication between sites and apps run by different people. Platforms run identities, people own them, and Secure Net carries what they send. | Draft standard, in public proposals (SNIPs). Released as numbered drafts; no human cryptographic review yet |
+| [Commonveil](https://github.com/Comutability/commonveil-rebuild) | Encrypted messaging and communities, self-hostable with Docker, and the first site built on Secure Net | Live at [commonveil.online](https://commonveil.online); Secure Net parts experimental and opt-in |
+| [Secure Net standards](https://comutability.org/standards) | How the standard is written, what implementations must do, and how it's governed | Draft |
+
+**Start with Secure Net:** [Start here](https://github.com/Comutability/secure-net/blob/main/docs/README.md) and [How Secure Net works](https://github.com/Comutability/secure-net/blob/main/docs/HOW_IT_WORKS.md).
+
 ## Where to begin
 
 | Destination | What you'll find |
@@ -36,7 +46,7 @@ Our scope is deliberately broad. Projects may include everyday utilities, educat
 
 You don't need to know how to programme to help. Start by sharing a real problem, reviewing an idea, testing usability or improving documentation. When proposing an idea, explain **who it helps**, **what problem it solves**, and **why existing options fall short**.
 
-**Current phase:** Establishing the community. Our founding charter is approved and [FileGuide](https://github.com/Comutability/Community/blob/main/projects/001-fileguide/PROJECT-BRIEF.md) is selected as our first **discovery project**, subject to user validation. Governance policies and release standards remain in development. No software has been released.
+**Current phase:** Establishing the community. Our founding charter is approved. Secure Net and Commonveil are under active development in the open. [FileGuide](https://github.com/Comutability/Community/blob/main/projects/001-fileguide/PROJECT-BRIEF.md) is selected as a **discovery project**, subject to user validation. Community governance policies remain proposals. Protocol changes are decided through public proposals and need a qualified human security review before acceptance.
 
 ---
 
